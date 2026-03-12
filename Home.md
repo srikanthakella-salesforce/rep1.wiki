@@ -18,9 +18,9 @@ Custom donor and donation data model with roll-up summaries, donor segmentation,
 <img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/f78f5e68-47a6-4ffc-809d-3e7fb65f7c09" />
 <img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/797165a0-482c-4fc0-98dd-1edfa23be784" />
 <img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/fad1cb92-c3cd-4bcb-943c-31ef2e71a741" />
+<img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/8b724b40-2264-415b-abaa-a13205fb93ab" />
+<img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/a2913735-42ed-41cb-9527-149b2b39b999" />
 <img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/ee2a38be-24ee-4c90-b87f-f96335529e07" />
-
-
 
 ### Service Cloud Ticketing System
 Case management configuration including Web-to-Case, Email-to-Case, entitlements, milestones, escalation rules, and customer satisfaction survey automation.
